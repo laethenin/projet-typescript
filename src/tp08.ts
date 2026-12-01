@@ -1,6 +1,6 @@
 class CompteBancaire {
-    public numero: string;
-    public solde: number;
+    private numero: string;
+    private solde: number;
 
     constructor(numero: string, solde: number) {
         this.numero = numero;
