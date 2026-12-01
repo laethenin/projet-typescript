@@ -4,7 +4,7 @@ type Apprenant = {
     moyenne: number;
 };
 
-const apprenants: Apprenant[] = [
+let apprenants: Apprenant[] = [
     { nom: "Alice", age: 22, moyenne: 15 },
     { nom: "Bob", age: 17, moyenne: 9 },
     { nom: "Charlie", age: 25, moyenne: 12 },
@@ -12,22 +12,22 @@ const apprenants: Apprenant[] = [
     { nom: "Eric", age: 16, moyenne: 14 }
 ];
 
-const admis = apprenants.filter(apprenant => apprenant.moyenne >= 10);
+let admis = apprenants.filter(apprenant => apprenant.moyenne >= 10);
 
 console.log("Apprenants admis :");
 
-for (const apprenant of admis) {
+for (let apprenant of admis) {
     console.log(
         `${apprenant.nom} - ${apprenant.age} ans - moyenne : ${apprenant.moyenne}`
     );
 }
 
-const nomsAdmis = apprenants
+let nomsAdmis = apprenants
     .filter(apprenant => apprenant.moyenne >= 10)
     .map(apprenant => apprenant.nom);
 
 console.log("\nNoms des apprenants admis :");
 
-for (const nom of nomsAdmis) {
+for (let nom of nomsAdmis) {
     console.log(nom);
 }

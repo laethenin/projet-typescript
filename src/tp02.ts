@@ -14,7 +14,7 @@ function isVille(value: unknown): value is Ville {
     );
 }
 
-const v: unknown = {
+let v: unknown = {
     nom: "Tokyo",
     population: 14200000
 };
