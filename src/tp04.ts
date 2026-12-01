@@ -9,13 +9,13 @@ class Ville {
     departement!: Departement;
 }
 
-const herault = new Departement();
-herault.code = "34";
-herault.nom = "Hérault";
+let dept = new Departement();
+dept.code = "34";
+dept.nom = "Hérault";
 
-const montpellier = new Ville();
-montpellier.nom = "Montpellier";
-montpellier.population = 307000;
-montpellier.departement = herault;
+let ville = new Ville();
+ville.nom = "Montpellier";
+ville.population = 307000;
+ville.departement = dept;
 
-console.log(montpellier);
+console.log(ville);

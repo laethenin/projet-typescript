@@ -13,7 +13,7 @@ class Ville {
     ) {}
 }
 
-const herault = new Departement("34", "Hérault");
-const montpellier = new Ville("Montpellier", 307000, herault);
+let dept = new Departement("34", "Hérault");
+let ville = new Ville("Montpellier", 307000, dept);
 
-console.log(montpellier);
+console.log(ville);

@@ -8,7 +8,7 @@ class Departement {
         console.log(`${this.code} - ${this.nom.toUpperCase()}`);
     }
 
-    modifierCode(nouveauCode: string): void {
+    setCode(nouveauCode: string): void {
         this.code = nouveauCode;
     }
 
@@ -16,7 +16,7 @@ class Departement {
         return this.code;
     }
 
-    modifierNom(nouveauNom: string): void {
+    setNom(nouveauNom: string): void {
         this.nom = nouveauNom;
     }
 
@@ -33,22 +33,22 @@ class Ville {
     ) {}
 }
 
-const herault = new Departement("34", "Hérault");
+let dept = new Departement("34", "Hérault");
 
-herault.afficher();
+dept.afficher();
 
-console.log("Code :", herault.getCode());
-console.log("Nom :", herault.getNom());
+console.log("Code :", dept.getCode());
+console.log("Nom :", dept.getNom());
 
-herault.modifierCode("340");
-herault.modifierNom("Hérault Modifié");
+dept.setCode("340");
+dept.setNom("Hérault Modifié");
 
-herault.afficher();
+dept.afficher();
 
 const montpellier = new Ville(
     "Montpellier",
     307000,
-    herault
+    dept
 );
 
 console.log(montpellier);
